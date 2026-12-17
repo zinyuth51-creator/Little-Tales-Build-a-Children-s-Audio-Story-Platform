@@ -1,0 +1,33 @@
+.body {
+    width: 100%;
+    height: 300px;
+    border: 1px solid #ccc;
+    background-color:#333
+}
+.search-section label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.search-box span {
+    margin-right: 10px;
+}
+
+.search-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 12px;
+}

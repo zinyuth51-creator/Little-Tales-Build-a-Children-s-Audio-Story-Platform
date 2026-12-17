@@ -9,7 +9,7 @@ body {
 }
 header {
     width: 100%;
-    height: 60px;
+    height: 100px;
     background-color: #282547;
     display: flex;
     justify-content: space-between;
@@ -61,12 +61,12 @@ a {
 .navigation:hover {
     color: #2563eb;
 }
-
+s
 .navigation:hover::after {
     width: 100%;
 }
 
-/* ACTIVE LINK */
+ACTIVE LINK */z
 .navigation.active {
     color: #2563eb;
 }
@@ -74,23 +74,3 @@ a {
 .navigation.active::after {
     width: 100%;
 }
-
-/* HAMBURGER BUTTON */
-.menu-btn {
-    display: none;
-    border: none;
-    background: none;
-    cursor: pointer;
-    width: 30px;
-}
-
-.menu-btn span {
-    display: block;
-    width: 25px;
-    height: 2px;
-    margin: 6px 0;
-    background: #111827;
-    transition: 0.3s;
-}
-
-
